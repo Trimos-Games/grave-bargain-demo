@@ -16,7 +16,7 @@ Projeye giren her üçüncü taraf parça burada lisansıyla listelenir (`CLAUDE
 | Visual Effect Graph | 17.6.0 | Çekirdek paket | Unity Companion License | |
 | Multiplayer Play Mode | 3.0.0 | Çekirdek paket | Unity Companion License | Yalnızca editör |
 | Test Framework, Performance Testing API | 1.8.0 / 6.6.0 | Çekirdek paketler | Unity Companion License | Yalnızca test |
-| Steamworks.NET | 2025.165.0 | github.com/rlabrecque/Steamworks.NET | MIT | Valve'ın `steam_api64.dll` dosyasını içerir; o dosya Steamworks SDK sözleşmesine tabidir |
+| Steamworks.NET | 2025.165.0 | github.com/rlabrecque/Steamworks.NET | MIT | Valve'ın `steam_api64.dll` dosyasını içerir; o dosya Steamworks SDK sözleşmesine tabidir. Lisans metni build ile birlikte gelir: `Licenses/Steamworks.NET.txt` |
 | Unity'nin Claude Code eklentisi (`unity@unity-agent-plugin`) | — | github.com/Unity-Technologies/unity-agent-plugin | Unity Companion License | Yalnızca geliştirme aracı, oyuna girmez |
 
 ## Sanat

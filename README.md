@@ -4,7 +4,7 @@
 
 ## [İndir: GraveBargain-Demo.zip](https://github.com/Trimos-Games/grave-bargain-demo/raw/main/GraveBargain-Demo.zip)
 
-Sürüm **0.7.0** · 431 MB · 25 Aralık 2026
+Sürüm **0.12.0** · 540 MB · 26 Aralık 2026
 
 ## Kurulum
 
