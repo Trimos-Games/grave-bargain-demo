@@ -4,7 +4,7 @@
 
 ## [İndir: GraveBargain-Demo.zip](https://github.com/Trimos-Games/grave-bargain-demo/raw/main/GraveBargain-Demo.zip)
 
-Sürüm **0.21.1** · 1025 MB · 29 Aralık 2026. Oyunun eski adı Grave Bargain'di; dosyanın ve deponun adı bu yüzden öyle kaldı.
+Sürüm **0.25.0** · 1025 MB · 30 Aralık 2026. Oyunun eski adı Grave Bargain'di; dosyanın ve deponun adı bu yüzden öyle kaldı.
 
 ## Kurulum
 
